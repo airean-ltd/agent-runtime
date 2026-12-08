@@ -24,7 +24,7 @@ jobs:
             echo "tag=$tag" >> "$GITHUB_OUTPUT"
           fi
       - if: steps.version.outputs.tag
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
       - if: steps.version.outputs.tag
         uses: actions/setup-node@v5
         with:
