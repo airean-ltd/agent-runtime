@@ -15,7 +15,7 @@ Releases are git tags that carry their built `dist/`. The repo is public, so ins
 Peer dependencies are optional and needed only where a runner is imported:
 
 - `./pi/runner`: `@earendil-works/pi-coding-agent` (`>=0.85.1 <2`) and `typebox` (`^1.3.30`, which takes in 1.4; tests run against typebox 1.4).
-- `./pi-durable/runner`: `@earendil-works/pi-durable`, `@earendil-works/chord`, `@earendil-works/pi-schema` and `@earendil-works/pi-coding-agent`, all pinned at `1.5.1`.
+- `./pi-durable/runner`: `@earendil-works/pi-durable`, `@earendil-works/chord`, `@earendil-works/pi-schema` and `@earendil-works/pi-coding-agent`, all pinned at `1.8.0`.
 - `./models`: needs no AI SDK package; apps pass in the `@ai-sdk/*` factories they already import.
 
 ## Tour
