@@ -5,7 +5,7 @@ import { createServer, request } from "node:http";
 import type { AddressInfo } from "node:net";
 import { tmpdir } from "node:os";
 import path from "node:path";
-import { Duplex, PassThrough } from "node:stream";
+import { type Duplex, duplexPair } from "node:stream";
 import { fileURLToPath } from "node:url";
 
 import { afterEach, describe, expect, it } from "vitest";
@@ -180,10 +180,9 @@ describe("createInProcessGateway", () => {
     const { gateway } = await setup();
     const token = await gateway.grant("run_1", 60_000);
     const connect = () => {
-      const up = new PassThrough();
-      const down = new PassThrough();
-      gateway.connect(Duplex.from({ readable: up, writable: down }));
-      return Duplex.from({ readable: down, writable: up });
+      const [ours, theirs] = duplexPair();
+      gateway.connect(theirs);
+      return ours;
     };
     const answer = await post({ connect }, "/v1/messages", { "x-api-key": token });
     expect(answer.status).toBe(200);
