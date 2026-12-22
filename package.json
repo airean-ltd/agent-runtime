@@ -70,9 +70,9 @@
     "release": "node scripts/release.mjs"
   },
   "devDependencies": {
-    "@ai-sdk/anthropic": "4.0.115",
-    "@ai-sdk/openai": "4.0.130",
-    "@ai-sdk/openai-compatible": "3.0.100",
+    "@ai-sdk/anthropic": "4.0.125",
+    "@ai-sdk/openai": "4.0.141",
+    "@ai-sdk/openai-compatible": "3.0.109",
     "@earendil-works/chord": "1.8.0",
     "@earendil-works/pi-coding-agent": "1.8.0",
     "@earendil-works/pi-durable": "1.8.0",
