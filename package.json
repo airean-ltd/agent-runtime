@@ -73,10 +73,10 @@
     "@ai-sdk/anthropic": "4.0.115",
     "@ai-sdk/openai": "4.0.130",
     "@ai-sdk/openai-compatible": "3.0.100",
-    "@earendil-works/chord": "1.8.0",
-    "@earendil-works/pi-coding-agent": "1.8.0",
-    "@earendil-works/pi-durable": "1.8.0",
-    "@earendil-works/pi-schema": "1.8.0",
+    "@earendil-works/chord": "1.10.0",
+    "@earendil-works/pi-coding-agent": "1.10.0",
+    "@earendil-works/pi-durable": "1.10.0",
+    "@earendil-works/pi-schema": "1.10.0",
     "@types/node": "^26",
     "typebox": "^1.3.30",
     "typescript": "^7.0.2",
@@ -84,10 +84,10 @@
     "vitest": "^5"
   },
   "peerDependencies": {
-    "@earendil-works/chord": "1.8.0",
+    "@earendil-works/chord": "1.10.0",
     "@earendil-works/pi-coding-agent": ">=0.85.1 <2",
-    "@earendil-works/pi-durable": "1.8.0",
-    "@earendil-works/pi-schema": "1.8.0",
+    "@earendil-works/pi-durable": "1.10.0",
+    "@earendil-works/pi-schema": "1.10.0",
     "typebox": "^1.3.30"
   },
   "peerDependenciesMeta": {
